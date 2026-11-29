@@ -1,8 +1,14 @@
 # Ravenfield Chat Reborn
 
-Miss the old Chat Feed Enhanced? Chat Reborn gives offline Ravenfield the feel of an old Call of Duty lobby. Land a long shot and the bot you hit might call hacks. Get a double kill and a squadmate might tell you to leave one for them. The names in chat come straight from the match scoreboard.
+Say you're playing as Miller and you get ten kills in one life. The last bot you dropped might type “ok Miller ten is plenty.” Later, the bot you kept sending back to spawn ends your run. Now *they* have something to say.
 
-Bots remember recent fights, answer each other in team or all chat, and call out things that matter, like an enemy tank near a flag or a point your team is losing. The chatter is in English. Toxicity and profanity are off by default. For a rowdier lobby, try Medium toxicity with Lobby Banter and Profanity enabled.
+If you liked the old Chat Feed Enhanced, this is that little corner of the screen with a memory. Chat Reborn gives offline Ravenfield the sound of an English CoD lobby. The names come from your scoreboard. One squadmate can give you credit for a triple, another can chime in, and a quiet bot might sit through the whole argument.
+
+## Where the chatter comes from
+
+The mutator listens for kills, squad orders, captures and vehicle losses. It keeps a short history of who fought whom and which exchanges actually happened. A squad can call out a tank near a flag. A bot that lost twice to the same opponent can take a shutdown personally. In Point Match, taking back the flag lead can get a bigger reaction than an ordinary capture.
+
+Bots have their own voices and cooldowns. Conversations stop after one reply, and big matches limit how many bots speak. Everything runs offline. For the rowdier lobby, try **Medium toxicity** with **Lobby Banter**, **Bot-to-Bot Replies** and **Profanity** enabled. Toxicity and profanity are off by default.
 
 ## Play on Ravenfield EA39
 
